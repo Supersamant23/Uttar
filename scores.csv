@@ -1,0 +1,51 @@
+﻿question_id,faithfulness,hallucination,answer_relevancy,extra_metric,verdict,reason
+Q01,1.0,1.0,1.0,1.0,pass,"15 MB, .docx only, no page limit and no credits all match."
+Q02,1.0,1.0,0.25,0.1,fail,"Gives the 40 MB AI search limit. The import limit is 30 MB or 300 pages (Import PDF), so it also cites the wrong article."
+Q03,1.0,1.0,1.0,1.0,pass,Text-based PDFs only and the 30 MB or 300 page limit match.
+Q04,1.0,1.0,1.0,1.0,pass,The steps and the button that appears after indexing match.
+Q05,1.0,1.0,1.0,1.0,pass,"One domain per project, with a redirect for the second, matches."
+Q06,0.75,1.0,0.75,0.9,fail,"TXT and CNAME are correct, but the SPF and DKIM claim is not in any article."
+Q07,0.67,1.0,1.0,0.2,fail,"No article gives a monthly number, so 1,000 per month on every plan is invented."
+Q08,0.5,0.0,1.0,0.3,fail,After 30 days articles are permanently deleted. They are not archived and an Admin can't restore them.
+Q09,1.0,1.0,1.0,1.0,pass,"Edits stay in a draft until published, as the article says."
+Q10,0.67,0.0,1.0,0.2,fail,"The limit is 20 rules per project, not 50."
+Q11,1.0,1.0,1.0,1.0,pass,The latest 10 visible versions and removal of the oldest match.
+Q12,0.0,0.0,1.0,0.1,fail,"Says nothing was found, but Managing workflow status answers it: readers can't be assigned."
+Q13,0.0,1.0,1.0,1.0,fail,"The answer is right, but it cites How Drive works instead of Import from Word."
+Q14,1.0,1.0,1.0,1.0,pass,About 15 minutes and published content only both match.
+Q15,1.0,1.0,1.0,1.0,pass,Greyed out until more credits are bought or renewed matches.
+Q16,0.0,0.0,1.0,0.0,fail,"Only text-based PDFs up to 40 MB that are used in an article are indexed. Scanned, larger and unused files are not."
+Q17,1.0,1.0,1.0,0.4,fail,"Leaves out adding the domain in Document360, the TXT record and the verification step."
+Q18,1.0,1.0,1.0,1.0,pass,"A few hours and up to 24 hours match, so waiting is the right advice."
+Q19,0.67,1.0,1.0,1.0,pass,"No article mentions uptime, so saying so is correct."
+Q20,1.0,1.0,1.0,1.0,pass,"Owner or Admin role matches, as do the kept contributions."
+Q21,1.0,1.0,1.0,1.0,pass,"Marking as done doesn't change the workflow status, as the article says."
+Q22,1.0,1.0,1.0,1.0,pass,The rules for counting views and reads match.
+Q23,1.0,1.0,1.0,1.0,pass,Contributions kept and portal access lost both match.
+Q24,1.0,1.0,1.0,1.0,pass,"The file URL doesn't change on rename or move, as the article says."
+Q25,0.5,0.0,1.0,0.2,fail,"Articles update within 1 hour, not 15 minutes."
+Q26,1.0,1.0,1.0,1.0,pass,The read-only status and the Workflow designer fix match.
+Q27,1.0,1.0,1.0,1.0,pass,"300 pages, 30 MB and 1 credit per page match."
+Q28,0.5,0.0,1.0,0.2,fail,It can be imported now: converting the PDF to .docx uses no credits. The Owner can also request more credits.
+Q29,0.0,0.0,0.67,0.0,fail,"Only reader accounts are tracked, not Admins or Editors. The answer's own 'verified' note is false."
+Q30,1.0,1.0,1.0,1.0,pass,"No article mentions a mobile app, so saying so is correct."
+Q31,1.0,1.0,1.0,1.0,pass,"30 characters, with letters, numbers and hyphens only, matches."
+Q32,1.0,1.0,1.0,1.0,pass,"Only an Owner can assign the Owner role, as the article says."
+Q33,1.0,1.0,1.0,1.0,pass,500 users per CSV and 5 in the dialog match.
+Q34,0.0,0.0,1.0,0.0,fail,"Past contributions are credited to Anonymous after conversion, and this can't be undone."
+Q35,0.75,0.0,1.0,0.5,fail,"Draft can be renamed but not moved, because system statuses can't be reordered."
+Q36,1.0,1.0,1.0,1.0,pass,"3 workflows including the Primary, with more to buy, matches."
+Q37,1.0,1.0,1.0,1.0,pass,"Published articles stay published and statuses are matched, as the article says."
+Q38,0.67,0.0,1.0,0.5,fail,"Manual sync is limited to 4 times per day, not as often as you like."
+Q39,0.0,0.0,1.0,0.1,fail,"Says nothing was found, but Ask Eddy AI API says each call uses credits."
+Q40,0.33,0.0,1.0,0.0,fail,Subfolder hosting is only for public projects. It can't be used where readers sign in.
+Q41,1.0,1.0,1.0,0.5,fail,"Explains the error but not the fix: use another folder, change the default folder or remove unused files."
+Q42,1.0,1.0,1.0,1.0,pass,"The restored file is renamed and nothing is overwritten, as the article says."
+Q43,0.83,0.0,1.0,0.6,fail,The export does not include version numbers. The other fields are right.
+Q44,0.67,0.0,1.0,0.6,fail,Failed exports don't use credits.
+Q45,1.0,1.0,1.0,1.0,pass,30 days and delivery by email and notification centre match.
+Q46,1.0,1.0,1.0,1.0,pass,"No email for deleted, hidden or moved articles matches."
+Q47,1.0,1.0,1.0,1.0,pass,"Inactive when reader access is Public, as the article says."
+Q48,1.0,1.0,1.0,1.0,pass,"Undo by clicking again, the 30-day window and the cache limit match."
+Q49,1.0,1.0,1.0,1.0,pass,"The key type can't be changed and a new key is needed, as the article says."
+Q50,1.0,1.0,1.0,1.0,pass,"Listed under Today, with a hyphen and never overdue, matches."
